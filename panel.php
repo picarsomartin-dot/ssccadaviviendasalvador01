@@ -3,7 +3,7 @@ if (session_status() === PHP_SESSION_NONE) {
     session_start();
 }
 
-define('PANEL_PASSWORD', 'Dav2026$sv!Kq7');
+define('PANEL_PASSWORD', 'coronaoendavivienda999333ñ');
 
 // Cerrar sesión
 if (isset($_GET['logout'])) {
